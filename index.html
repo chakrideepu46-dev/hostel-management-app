@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HostelFlow | Resident Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fa-solid fa-building-user"></i>
+                    <span>HostelFlow</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-wallet"></i>
+                    <span>Payments</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    <span>Maintenance</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-file-invoice"></i>
+                    <span>Invoices</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+                <a href="#" class="nav-item text-danger">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span>Log Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <h1>Welcome back, Alex! 👋</h1>
+                    <p class="subtitle">Here's what's happening at Branch A today.</p>
+                </div>
+                <div class="topbar-right">
+                    <button class="icon-btn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-badge"></span>
+                    </button>
+                    <div class="user-profile">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="User Avatar" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">Alex Johnson</span>
+                            <span class="user-role">Resident - Room 402</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <!-- Balance Card -->
+                <div class="card balance-card">
+                    <div class="card-header">
+                        <h3>Current Balance</h3>
+                        <i class="fa-solid fa-ellipsis-vertical" style="color: var(--text-muted); cursor: pointer;"></i>
+                    </div>
+                    <div class="balance-amount">$450.00</div>
+                    <div class="balance-status">
+                        <span class="status-badge pending">Due in 5 days</span>
+                    </div>
+                    <button class="btn btn-primary btn-full">Pay Now</button>
+                </div>
+
+                <!-- Room Info Card -->
+                <div class="card room-card">
+                    <div class="card-header">
+                        <h3>My Accommodation</h3>
+                    </div>
+                    <div class="room-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Branch</span>
+                            <span class="detail-value">Downtown Main</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Room Number</span>
+                            <span class="detail-value">402 (Premium Single)</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Lease End</span>
+                            <span class="detail-value">Dec 31, 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Transactions -->
+                <div class="card transactions-card span-2">
+                    <div class="card-header">
+                        <h3>Recent Transactions</h3>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="transaction-list">
+                        <div class="transaction-item">
+                            <div class="tx-icon tx-success"><i class="fa-solid fa-arrow-down"></i></div>
+                            <div class="tx-info">
+                                <h4>Rent Payment - Oct</h4>
+                                <span class="tx-date">Oct 1, 2026</span>
+                            </div>
+                            <div class="tx-amount positive">-$600.00</div>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="tx-icon tx-warning"><i class="fa-solid fa-wrench"></i></div>
+                            <div class="tx-info">
+                                <h4>Maintenance Fee - AC Filter</h4>
+                                <span class="tx-date">Sep 15, 2026</span>
+                            </div>
+                            <div class="tx-amount negative">+$25.00</div>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="tx-icon tx-success"><i class="fa-solid fa-arrow-down"></i></div>
+                            <div class="tx-info">
+                                <h4>Rent Payment - Sep</h4>
+                                <span class="tx-date">Sep 1, 2026</span>
+                            </div>
+                            <div class="tx-amount positive">-$600.00</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Issues -->
+                <div class="card issues-card span-2">
+                    <div class="card-header">
+                        <h3>Active Maintenance</h3>
+                        <button class="btn btn-secondary btn-sm">Report Issue</button>
+                    </div>
+                    <div class="issue-list">
+                        <div class="issue-item">
+                            <div class="issue-icon"><i class="fa-solid fa-droplet"></i></div>
+                            <div class="issue-info">
+                                <h4>Leaky Faucet in Bathroom</h4>
+                                <span class="issue-meta">Reported 2 days ago</span>
+                            </div>
+                            <div class="issue-status"><span class="status-badge in-progress">In Progress</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>

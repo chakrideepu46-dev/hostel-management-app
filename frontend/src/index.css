@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-secondary font-sans antialiased transition-colors duration-300;
+  }
+}
+
+html.dark {
+  background-color: #0b1121;
+}
+html.dark body, html.dark .bg-\[\#F8FAFC\] {
+  background-color: #0b1121 !important;
+}
+html.dark .bg-white {
+  background-color: #1e293b !important;
+}
+html.dark .border-slate-100, html.dark .border-slate-200 {
+  border-color: #334155 !important;
+}
+html.dark .text-slate-800, html.dark .text-slate-700 {
+  color: #f8fafc !important;
+}
+html.dark .text-slate-600, html.dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+html.dark .bg-slate-50, html.dark .bg-slate-100 {
+  background-color: #334155 !important;
+}
+html.dark .bg-indigo-600 {
+  background-color: #9333ea !important;
+}
+html.dark .text-indigo-600, html.dark .text-indigo-700 {
+  color: #c084fc !important;
+}
+html.dark .bg-indigo-50, html.dark .bg-indigo-100 {
+  background-color: rgba(147, 51, 234, 0.15) !important;
+}
+html.dark .shadow-indigo-600\/20 {
+  box-shadow: 0 4px 14px 0 rgba(147, 51, 234, 0.39) !important;
+}
